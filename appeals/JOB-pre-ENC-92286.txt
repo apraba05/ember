@@ -1,0 +1,39 @@
+PRE-BILL CORRECTION NOTICE — HELD BEFORE SUBMISSION
+====================================================================
+
+Encounter    : ENC-92286        Patient: P-7523
+Date of svc  : 2026-08-04        Payer:   Allegiant Medicare Advantage
+Provider     : L. Bhatt, MD (Orthopedic Surgery)
+Coded lines  : 29881, 29877
+Diagnoses    : M23.221
+
+EDIT TRIPPED : Chondroplasty bundled into meniscectomy, same compartment [NCCI-PTP-29881-29877]
+SEVERITY     : HIGH
+AT RISK      : $399.42 on CPT 29877
+
+WHY THIS WOULD DENY
+  29877 (chondroplasty) is a column-2 code to 29881 (meniscectomy) when
+  performed in the same knee compartment. Modifier indicator 1 means an
+  override modifier is allowed only when the work is in a separate
+  compartment.
+  Authority: NCCI Policy Manual Ch. 4 §E.7 — PTP edit 29881/29877, modifier
+  indicator 1
+
+PROJECTED REMITTANCE IF SUBMITTED AS CODED
+  CARC 97 — The benefit for this service is included in the payment/allowance for
+  another service that has already been adjudicated.
+  RARC M80 — Not covered when performed during the same session/date as a previously
+  processed service for the patient.
+
+CORRECTION TO APPLY BEFORE RELEASE
+  If the chondroplasty was performed in a separate compartment, append
+  modifier XS to 29877 and document the compartment. Otherwise drop the
+  29877 line.
+
+OUTCOME
+  Claim held in pre-bill queue. Applying the correction above avoids a
+  CARC 97 denial, one appeal cycle, and roughly 34 days of A/R aging on
+  $399.42.
+
+--
+Drafted by the pre-bill audit agent | rule NCCI-PTP-29881-29877 | generated 2026-08-20T04:44:06Z

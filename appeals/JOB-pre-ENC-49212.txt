@@ -1,0 +1,36 @@
+PRE-BILL CORRECTION NOTICE — HELD BEFORE SUBMISSION
+====================================================================
+
+Encounter    : ENC-49212        Patient: P-6044
+Date of svc  : 2026-08-11        Payer:   Northstar Medicaid MCO
+Provider     : M. Duarte, MD (Cardiology)
+Coded lines  : 93000, 93005
+Diagnoses    : R00.0
+
+EDIT TRIPPED : Complete ECG billed alongside tracing-only ECG [NCCI-MUTEX-93000-93005]
+SEVERITY     : HIGH
+AT RISK      : $44.80 on CPT 93005
+
+WHY THIS WOULD DENY
+  93000 is the global ECG (tracing plus interpretation). 93005 is the
+  tracing alone. The two are mutually exclusive on the same date of service
+  for the same provider.
+  Authority: NCCI Policy Manual Ch. 11 §C.2 — mutually exclusive edit 93000/93005
+
+PROJECTED REMITTANCE IF SUBMITTED AS CODED
+  CARC B15 — This service/procedure requires that a qualifying service/procedure be
+  received and covered.
+  RARC M144 — Pre-/post-operative care payment is included in the allowance for the
+  surgery provided.
+
+CORRECTION TO APPLY BEFORE RELEASE
+  Bill 93000 alone. The 93005 tracing is already inside the global ECG code;
+  no modifier can unbundle a mutually exclusive pair.
+
+OUTCOME
+  Claim held in pre-bill queue. Applying the correction above avoids a
+  CARC B15 denial, one appeal cycle, and roughly 34 days of A/R aging on
+  $44.80.
+
+--
+Drafted by the pre-bill audit agent | rule NCCI-MUTEX-93000-93005 | generated 2026-08-20T02:12:40Z

@@ -1,0 +1,36 @@
+PRE-BILL CORRECTION NOTICE — HELD BEFORE SUBMISSION
+====================================================================
+
+Encounter    : ENC-76909        Patient: P-3051
+Date of svc  : 2026-08-07        Payer:   Blue Ridge PPO
+Provider     : T. Okafor, DO (Family Medicine)
+Coded lines  : 99214
+Diagnoses    : Z00.00
+
+EDIT TRIPPED : Problem-focused E/M linked only to a routine exam diagnosis [DX-MISMATCH-99214-Z0000]
+SEVERITY     : HIGH
+AT RISK      : $184.74 on CPT 99214
+
+WHY THIS WOULD DENY
+  99214 requires a diagnosis supporting moderate medical decision making.
+  Z00.00 (routine general exam without abnormal findings) does not establish
+  medical necessity for a problem-oriented visit.
+  Authority: Payer LCD L34074 — E/M medical necessity; ICD-10-CM Z00.00 exclusion
+  note
+
+PROJECTED REMITTANCE IF SUBMITTED AS CODED
+  CARC 50 — These are non-covered services because this is not deemed a medical
+  necessity by the payer.
+  RARC N115 — This decision was based on a Local Coverage Determination (LCD).
+
+CORRECTION TO APPLY BEFORE RELEASE
+  Link the problem-oriented diagnosis from the assessment, or recode the
+  visit to the preventive series (99395-99397).
+
+OUTCOME
+  Claim held in pre-bill queue. Applying the correction above avoids a
+  CARC 50 denial, one appeal cycle, and roughly 34 days of A/R aging on
+  $184.74.
+
+--
+Drafted by the pre-bill audit agent | rule DX-MISMATCH-99214-Z0000 | generated 2026-08-20T03:49:46Z

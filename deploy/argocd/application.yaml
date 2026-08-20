@@ -1,0 +1,17 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: ember-prebill-audit
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/ember-health/prebill-audit.git
+    targetRevision: main
+    path: deploy/helm
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: claims
+  syncPolicy:
+    automated: {prune: true, selfHeal: true}
+    syncOptions: [CreateNamespace=true]

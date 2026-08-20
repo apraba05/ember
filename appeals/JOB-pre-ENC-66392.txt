@@ -1,0 +1,35 @@
+PRE-BILL CORRECTION NOTICE — HELD BEFORE SUBMISSION
+====================================================================
+
+Encounter    : ENC-66392        Patient: P-4946
+Date of svc  : 2026-08-01        Payer:   Meridian Health Plan
+Provider     : M. Duarte, MD (Internal Medicine)
+Coded lines  : 80053, 82947
+Diagnoses    : E11.9
+
+EDIT TRIPPED : Glucose unbundled from comprehensive metabolic panel [NCCI-PTP-80053-82947]
+SEVERITY     : MEDIUM
+AT RISK      : $21.21 on CPT 82947
+
+WHY THIS WOULD DENY
+  82947 (glucose, quantitative) is a component of the 80053 panel. Billing
+  both on the same date of service unbundles the panel.
+  Authority: NCCI Policy Manual Ch. 10 §B.3 — organ/disease panel component billing
+
+PROJECTED REMITTANCE IF SUBMITTED AS CODED
+  CARC 97 — The benefit for this service is included in the payment/allowance for
+  another service that has already been adjudicated.
+  RARC M15 — Separately billed services/tests have been bundled as they are considered
+  components of the same procedure.
+
+CORRECTION TO APPLY BEFORE RELEASE
+  Remove the 82947 line, or append modifier 91 if this was a medically
+  necessary repeat draw at a distinct time.
+
+OUTCOME
+  Claim held in pre-bill queue. Applying the correction above avoids a
+  CARC 97 denial, one appeal cycle, and roughly 34 days of A/R aging on
+  $21.21.
+
+--
+Drafted by the pre-bill audit agent | rule NCCI-PTP-80053-82947 | generated 2026-08-20T03:13:03Z

@@ -1,0 +1,35 @@
+PRE-BILL CORRECTION NOTICE — HELD BEFORE SUBMISSION
+====================================================================
+
+Encounter    : ENC-17997        Patient: P-9015
+Date of svc  : 2026-08-10        Payer:   Allegiant Medicare Advantage
+Provider     : S. Kowalski, PA-C (Radiology)
+Coded lines  : 71046
+Diagnoses    : M54.50
+
+EDIT TRIPPED : Chest radiograph billed against a lumbar diagnosis [DX-MISMATCH-71046-M5450]
+SEVERITY     : MEDIUM
+AT RISK      : $90.55 on CPT 71046
+
+WHY THIS WOULD DENY
+  71046 (chest x-ray, 2 views) is not supported by M54.50 (low back pain)
+  alone. The linked diagnosis must describe a thoracic indication.
+  Authority: Payer LCD L35038 — radiology medical necessity; ICD-10-CM to CPT
+  crosswalk
+
+PROJECTED REMITTANCE IF SUBMITTED AS CODED
+  CARC 50 — These are non-covered services because this is not deemed a medical
+  necessity by the payer.
+  RARC N115 — This decision was based on a Local Coverage Determination (LCD).
+
+CORRECTION TO APPLY BEFORE RELEASE
+  Link the thoracic indication documented in the order (for example R07.9
+  chest pain or R06.02 shortness of breath).
+
+OUTCOME
+  Claim held in pre-bill queue. Applying the correction above avoids a
+  CARC 50 denial, one appeal cycle, and roughly 34 days of A/R aging on
+  $90.55.
+
+--
+Drafted by the pre-bill audit agent | rule DX-MISMATCH-71046-M5450 | generated 2026-08-20T00:22:47Z

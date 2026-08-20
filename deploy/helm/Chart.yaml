@@ -1,0 +1,6 @@
+apiVersion: v2
+name: prebill-audit
+description: Pre-bill NCCI audit engine and agentic appeal drafter
+type: application
+version: 0.1.0
+appVersion: "0.1.0"

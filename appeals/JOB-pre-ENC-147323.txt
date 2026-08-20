@@ -1,0 +1,34 @@
+PRE-BILL CORRECTION NOTICE — HELD BEFORE SUBMISSION
+====================================================================
+
+Encounter    : ENC-147323        Patient: P-5422
+Date of svc  : 2026-08-13        Payer:   Blue Ridge PPO
+Provider     : S. Kowalski, PA-C (Otolaryngology)
+Coded lines  : 69210 x2
+Diagnoses    : H61.23
+
+EDIT TRIPPED : Bilateral cerumen removal reported as units instead of modifier 50 [MOD-50-BILATERAL-69210]
+SEVERITY     : MEDIUM
+AT RISK      : $117.04 on CPT 69210
+
+WHY THIS WOULD DENY
+  69210 is a unilateral code. Bilateral impacted cerumen removal must be
+  reported with modifier 50, not two units.
+  Authority: CPT Appendix A — modifier 50; CMS bilateral surgery indicator 1 for
+  69210
+
+PROJECTED REMITTANCE IF SUBMITTED AS CODED
+  CARC 4 — The procedure code is inconsistent with the modifier used.
+  RARC N56 — Procedure code billed is not correct/valid for the services billed or the
+  date of service billed.
+
+CORRECTION TO APPLY BEFORE RELEASE
+  Collapse to one unit of 69210 with modifier 50 appended.
+
+OUTCOME
+  Claim held in pre-bill queue. Applying the correction above avoids a
+  CARC 4 denial, one appeal cycle, and roughly 34 days of A/R aging on
+  $117.04.
+
+--
+Drafted by the pre-bill audit agent | rule MOD-50-BILATERAL-69210 | generated 2026-08-20T12:00:11Z

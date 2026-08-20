@@ -1,0 +1,35 @@
+PRE-BILL CORRECTION NOTICE — HELD BEFORE SUBMISSION
+====================================================================
+
+Encounter    : ENC-65290        Patient: P-5147
+Date of svc  : 2026-08-06        Payer:   Northstar Medicaid MCO
+Provider     : A. Reyes, MD (Family Medicine)
+Coded lines  : 99213, 20610
+Diagnoses    : M17.11, M25.561
+
+EDIT TRIPPED : E/M on same day as minor procedure is missing modifier 25 [MOD-25-EM-WITH-PROC]
+SEVERITY     : HIGH
+AT RISK      : $136.64 on CPT 99213
+
+WHY THIS WOULD DENY
+  A significant, separately identifiable E/M service performed on the same
+  day as a minor procedure must carry modifier 25 or it is absorbed into the
+  procedure's global period.
+  Authority: CPT Appendix A — modifier 25; NCCI Policy Manual Ch. 1 §D
+
+PROJECTED REMITTANCE IF SUBMITTED AS CODED
+  CARC 4 — The procedure code is inconsistent with the modifier used.
+  RARC N519 — Invalid combination of HCPCS modifiers.
+
+CORRECTION TO APPLY BEFORE RELEASE
+  Append modifier 25 to the E/M line and ensure the note documents a
+  separately identifiable service beyond the procedure's inherent
+  evaluation.
+
+OUTCOME
+  Claim held in pre-bill queue. Applying the correction above avoids a
+  CARC 4 denial, one appeal cycle, and roughly 34 days of A/R aging on
+  $136.64.
+
+--
+Drafted by the pre-bill audit agent | rule MOD-25-EM-WITH-PROC | generated 2026-08-20T03:08:55Z

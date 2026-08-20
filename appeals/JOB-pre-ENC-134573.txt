@@ -1,0 +1,36 @@
+PRE-BILL CORRECTION NOTICE — HELD BEFORE SUBMISSION
+====================================================================
+
+Encounter    : ENC-134573        Patient: P-2084
+Date of svc  : 2026-08-17        Payer:   Allegiant Medicare Advantage
+Provider     : M. Duarte, MD (Wound Care)
+Coded lines  : 11042 x3
+Diagnoses    : L97.909
+
+EDIT TRIPPED : Debridement units exceed the medically unlikely edit [MUE-11042-UNITS]
+SEVERITY     : MEDIUM
+AT RISK      : $610.35 on CPT 11042
+
+WHY THIS WOULD DENY
+  11042 (debridement, subcutaneous tissue, first 20 sq cm) carries a
+  practitioner MUE of 1 per date of service. Additional area is reported
+  with add-on 11045.
+  Authority: CMS Practitioner Services MUE table — 11042, MAI 3 (date of service
+  edit)
+
+PROJECTED REMITTANCE IF SUBMITTED AS CODED
+  CARC 151 — Payment adjusted because the payer deems the information submitted does
+  not support this many/frequency of services.
+  RARC M53 — Missing/incomplete/invalid days or units of service.
+
+CORRECTION TO APPLY BEFORE RELEASE
+  Report one unit of 11042 plus the appropriate number of 11045 add-on units
+  for each additional 20 sq cm.
+
+OUTCOME
+  Claim held in pre-bill queue. Applying the correction above avoids a
+  CARC 151 denial, one appeal cycle, and roughly 34 days of A/R aging on
+  $610.35.
+
+--
+Drafted by the pre-bill audit agent | rule MUE-11042-UNITS | generated 2026-08-20T07:35:55Z
